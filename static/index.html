@@ -1,0 +1,755 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="Proof Over Pedigree is a skills-first hiring platform focused on verified abilities and real work instead of college names."
+  />
+  <title>Proof Over Pedigree — Your Skills. Your Opportunity.</title>
+
+  <!-- Google Font: Inter (with clean system fallbacks in CSS) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- External Stylesheet -->
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Skip link for keyboard accessibility -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- ======================== NAVBAR ======================== -->
+  <header class="site-header" id="site-header">
+    <div class="container nav-container">
+      <!-- Brand Logo -->
+      <a href="#home" class="brand" aria-label="Proof Over Pedigree Home">
+        <span class="brand-icon" aria-hidden="true">
+          <svg viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path
+              d="M14 2.5L4.5 6.5V13.2C4.5 19.2 8.55 24.75 14 26C19.45 24.75 23.5 19.2 23.5 13.2V6.5L14 2.5Z"
+              fill="currentColor"
+              fill-opacity="0.14"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linejoin="round"
+            />
+            <path
+              d="M9.8 14.3L12.7 17.2L18.5 11.4"
+              stroke="currentColor"
+              stroke-width="2.2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            />
+          </svg>
+        </span>
+        <span class="brand-text">Proof Over Pedigree</span>
+      </a>
+
+      <!-- Mobile Menu Toggle -->
+      <button
+        type="button"
+        class="nav-toggle"
+        id="nav-toggle"
+        aria-expanded="false"
+        aria-controls="primary-nav"
+        aria-label="Toggle navigation menu"
+      >
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+
+      <!-- Navigation Links -->
+      <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#how-it-works" class="nav-link">How It Works</a></li>
+          <li><a href="#features" class="nav-link">Features</a></li>
+          <li><a href="assessment.html" class="nav-link">Assessment</a></li>
+          <li>
+            <button
+              type="button"
+              class="btn btn-primary btn-sm nav-login-btn"
+              data-open-login="candidate"
+            >
+              Login
+            </button>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- ======================== HERO SECTION ======================== -->
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <!-- Hero Text Content -->
+        <div class="hero-content">
+          <div class="eyebrow">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            Skills-First Hiring Platform
+          </div>
+
+          <h1 class="hero-title">
+            Your Skills.<br />
+            <span class="text-primary">Your Opportunity.</span>
+          </h1>
+
+          <p class="hero-subtitle">
+            Talent shouldn't be filtered out by a college name. Proof Over Pedigree
+            connects candidates and recruiters through verified skills, real projects,
+            and pedigree-blind evaluations — so what you can build speaks louder than
+            where you studied.
+          </p>
+
+          <div class="hero-actions">
+            <a href="assessment.html" class="btn btn-primary btn-lg">
+              Get Started
+              <svg viewBox="0 0 20 20" fill="none" aria-hidden="true" class="btn-icon">
+                <path
+                  d="M4.167 10H15.833M15.833 10L10.833 5M15.833 10L10.833 15"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </a>
+            <a href="#how-it-works" class="btn btn-outline btn-lg">See How It Works</a>
+          </div>
+
+          <!-- Quick Trust Highlights -->
+          <div class="hero-highlights" aria-label="Platform highlights">
+            <div class="highlight-item">
+              <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <path
+                  d="M16.667 5L7.5 14.167L3.333 10"
+                  stroke="currentColor"
+                  stroke-width="2.2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+              <span>College names hidden during review</span>
+            </div>
+            <div class="highlight-item">
+              <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <path
+                  d="M16.667 5L7.5 14.167L3.333 10"
+                  stroke="currentColor"
+                  stroke-width="2.2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+              <span>Backed by practical proof of work</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hero Visual: Verified Skill Profile Card -->
+        <div class="hero-visual">
+          <div class="profile-card" aria-label="Sample verified skill profile card">
+            <!-- Decorative subtle glow behind card -->
+            <div class="profile-card-glow" aria-hidden="true"></div>
+
+            <div class="profile-card-header">
+              <div class="profile-avatar" aria-hidden="true">C4</div>
+              <div class="profile-meta">
+                <p class="profile-id">Candidate #0428</p>
+                <p class="profile-role">Frontend Developer</p>
+              </div>
+              <span class="verified-pill">
+                <svg viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <path
+                    d="M8 1.5L13 3.5V7.7C13 11 10.8 13.7 8 14.5C5.2 13.7 3 11 3 7.7V3.5L8 1.5Z"
+                    fill="currentColor"
+                    fill-opacity="0.18"
+                    stroke="currentColor"
+                    stroke-width="1.4"
+                  />
+                  <path
+                    d="M5.7 8.1L7.3 9.7L10.5 6.5"
+                    stroke="currentColor"
+                    stroke-width="1.5"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+                Verified
+              </span>
+            </div>
+
+            <!-- Redacted Education Row -->
+            <div class="redacted-row">
+              <div class="redacted-label">
+                <svg viewBox="0 0 18 18" fill="none" aria-hidden="true">
+                  <path
+                    d="M2.25 2.25L15.75 15.75M7.41 7.41A2.25 2.25 0 0010.59 10.59M4.58 4.62C3.09 5.66 2 7.2 1.5 9c1.27 3.06 4.19 5.25 7.5 5.25 1.32 0 2.57-.33 3.67-.92M9.53 3.77C12.66 4.02 15.27 6.13 16.5 9c-.46 1.11-1.12 2.11-1.95 2.94"
+                    stroke="currentColor"
+                    stroke-width="1.5"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+                <span>College / Degree</span>
+              </div>
+              <span class="redacted-badge" title="Hidden to prevent bias">
+                Hidden in Blind Review
+              </span>
+            </div>
+
+            <!-- Verified Score Bar -->
+            <div class="score-box">
+              <div class="score-header">
+                <span class="score-label">Practical Skill Score</span>
+                <span class="score-value">94 / 100</span>
+              </div>
+              <div class="progress-track" role="progressbar" aria-valuenow="94" aria-valuemin="0" aria-valuemax="100" aria-label="Practical skill score 94 out of 100">
+                <div class="progress-fill" style="width: 94%;"></div>
+              </div>
+            </div>
+
+            <!-- Verified Skill Badges -->
+            <div class="skill-section">
+              <p class="mini-heading">Verified Skills</p>
+              <div class="skill-badges">
+                <span class="skill-badge">HTML &amp; Accessibility <strong>98%</strong></span>
+                <span class="skill-badge">CSS Layouts <strong>95%</strong></span>
+                <span class="skill-badge">JavaScript ES6+ <strong>91%</strong></span>
+                <span class="skill-badge">API Integration <strong>92%</strong></span>
+              </div>
+            </div>
+
+            <!-- Proof Artifact Summary -->
+            <div class="proof-footer">
+              <div class="proof-item">
+                <span class="proof-count">3</span>
+                <span class="proof-caption">Verified Projects</span>
+              </div>
+              <div class="proof-divider" aria-hidden="true"></div>
+              <div class="proof-item">
+                <span class="proof-count">Top 6%</span>
+                <span class="proof-caption">Challenge Rank</span>
+              </div>
+              <div class="proof-divider" aria-hidden="true"></div>
+              <div class="proof-item">
+                <span class="proof-count">0%</span>
+                <span class="proof-caption">Pedigree Bias</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================== ABOUT / MISSION SECTION ======================== -->
+    <section class="section section-alt" id="about">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Our Mission</span>
+          <h2 class="section-title">Hiring Based on Proof, Not College Names</h2>
+          <p class="section-subtitle">
+            Traditional screening discards skilled self-taught developers, bootcamp grads,
+            and students from lesser-known colleges before anyone sees their work.
+            We're changing the first filter from pedigree to performance.
+          </p>
+        </div>
+
+        <!-- Traditional vs Proof Over Pedigree Comparison -->
+        <div class="comparison-grid reveal">
+          <!-- Traditional Hiring Card -->
+          <article class="compare-card compare-old">
+            <div class="compare-header">
+              <span class="compare-icon compare-icon-muted" aria-hidden="true">
+                <svg viewBox="0 0 20 20" fill="none">
+                  <path
+                    d="M15 5L5 15M5 5L15 15"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                  />
+                </svg>
+              </span>
+              <h3>Traditional Hiring</h3>
+            </div>
+            <ul class="compare-list">
+              <li>Resumes filtered by university tier and brand names</li>
+              <li>Unverified buzzwords carry more weight than real code</li>
+              <li>Skilled candidates overlooked without elite referrals</li>
+              <li>Slow interviews that repeat basic checks</li>
+            </ul>
+          </article>
+
+          <!-- Proof Over Pedigree Card -->
+          <article class="compare-card compare-new">
+            <div class="compare-header">
+              <span class="compare-icon compare-icon-blue" aria-hidden="true">
+                <svg viewBox="0 0 20 20" fill="none">
+                  <path
+                    d="M16.667 5L7.5 14.167L3.333 10"
+                    stroke="currentColor"
+                    stroke-width="2.2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </span>
+              <h3>Proof Over Pedigree</h3>
+            </div>
+            <ul class="compare-list">
+              <li>Blind initial review hides college and graduation labels</li>
+              <li>Candidates prove ability with practical challenges &amp; projects</li>
+              <li>Equal visibility for builders from every background</li>
+              <li>Recruiters shortlist faster using verified skill signals</li>
+            </ul>
+          </article>
+        </div>
+
+        <!-- Mission Pillars -->
+        <div class="pillars-grid reveal">
+          <div class="pillar-item">
+            <h4>Fair Access</h4>
+            <p>Every candidate starts on a level playing field measured by capability.</p>
+          </div>
+          <div class="pillar-item">
+            <h4>Real-World Signal</h4>
+            <p>Hands-on outputs tell you far more than a static PDF resume ever could.</p>
+          </div>
+          <div class="pillar-item">
+            <h4>Faster Hiring</h4>
+            <p>Teams spend interview time on proven problem-solvers ready to contribute.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================== HOW IT WORKS SECTION ======================== -->
+    <section class="section" id="how-it-works">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Simple Process</span>
+          <h2 class="section-title">How It Works</h2>
+          <p class="section-subtitle">
+            Four straightforward steps to move hiring from resume guesswork to verified proof.
+          </p>
+        </div>
+
+        <ol class="steps-grid">
+          <li class="step-card reveal">
+            <div class="step-number">01</div>
+            <h3 class="step-title">Build Your Skill Profile</h3>
+            <p class="step-desc">
+              Add your real projects, code samples, or choose role-focused skill challenges
+              to showcase what you can actually build.
+            </p>
+          </li>
+
+          <li class="step-card reveal">
+            <div class="step-number">02</div>
+            <h3 class="step-title">Earn Verified Proof</h3>
+            <p class="step-desc">
+              Submissions are scored with transparent rubrics to generate trusted skill
+              badges and objective competency metrics.
+            </p>
+          </li>
+
+          <li class="step-card reveal">
+            <div class="step-number">03</div>
+            <h3 class="step-title">Pedigree-Blind Review</h3>
+            <p class="step-desc">
+              Recruiters review your verified work and skill breakdown first — with college
+              names and degree branding completely hidden.
+            </p>
+          </li>
+
+          <li class="step-card reveal">
+            <div class="step-number">04</div>
+            <h3 class="step-title">Match &amp; Get Hired</h3>
+            <p class="step-desc">
+              Shortlisted candidates connect directly with hiring teams looking for their
+              proven strengths, not their alumni network.
+            </p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ======================== KEY FEATURES SECTION ======================== -->
+    <section class="section section-alt" id="features">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Platform Capabilities</span>
+          <h2 class="section-title">Key Features</h2>
+          <p class="section-subtitle">
+            Everything candidates and hiring teams need to evaluate talent fairly and effectively.
+          </p>
+        </div>
+
+        <div class="features-grid">
+          <!-- Feature 1 -->
+          <article class="feature-card reveal">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none">
+                <path
+                  d="M3 3L21 21M9.88 9.88A3 3 0 0014.12 14.12M6.1 6.16C4.12 7.55 2.67 9.6 2 12c1.73 4.39 6 7.5 10 7.5 1.77 0 3.44-.46 4.9-1.26M12.71 4.55C16.89 4.89 20.36 7.72 22 12c-.62 1.56-1.56 2.95-2.74 4.09"
+                  stroke="currentColor"
+                  stroke-width="1.9"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </div>
+            <h3>Pedigree-Free Screening</h3>
+            <p>
+              Automatically masks college names, GPAs, and graduation labels during initial
+              shortlisting so talent is judged purely on ability.
+            </p>
+          </article>
+
+          <!-- Feature 2 -->
+          <article class="feature-card reveal">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none">
+                <path
+                  d="M16 18L22 12L16 6M8 6L2 12L8 18"
+                  stroke="currentColor"
+                  stroke-width="1.9"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </div>
+            <h3>Verified Skill Challenges</h3>
+            <p>
+              Practical, job-relevant tasks test real problem-solving and execution instead
+              of memorized theory or trick questions.
+            </p>
+          </article>
+
+          <!-- Feature 3 -->
+          <article class="feature-card reveal">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none">
+                <path
+                  d="M12 2L4 5.5V11.1C4 16.5 7.4 21.4 12 22.8C16.6 21.4 20 16.5 20 11.1V5.5L12 2Z"
+                  stroke="currentColor"
+                  stroke-width="1.9"
+                  stroke-linejoin="round"
+                />
+                <path
+                  d="M8.5 12.2L10.8 14.5L15.6 9.7"
+                  stroke="currentColor"
+                  stroke-width="1.9"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </div>
+            <h3>Proof-Backed Badges</h3>
+            <p>
+              Every skill badge links straight to evaluated work and rubric scores so
+              recruiters can trust what a candidate claims.
+            </p>
+          </article>
+
+          <!-- Feature 4 -->
+          <article class="feature-card reveal">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none">
+                <rect
+                  x="3"
+                  y="4"
+                  width="18"
+                  height="16"
+                  rx="2.5"
+                  stroke="currentColor"
+                  stroke-width="1.9"
+                />
+                <path
+                  d="M3 9H21M8 14H12M8 17H15"
+                  stroke="currentColor"
+                  stroke-width="1.9"
+                  stroke-linecap="round"
+                />
+              </svg>
+            </div>
+            <h3>Portfolio &amp; Code Showcase</h3>
+            <p>
+              Organize live demos, GitHub repositories, and short case studies into one
+              clean, shareable proof profile.
+            </p>
+          </article>
+
+          <!-- Feature 5 -->
+          <article class="feature-card reveal">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none">
+                <path
+                  d="M4 20V10M10 20V4M16 20V13M22 20H2"
+                  stroke="currentColor"
+                  stroke-width="1.9"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </div>
+            <h3>Bias-Aware Insights</h3>
+            <p>
+              Consistent scoring criteria help hiring teams compare candidates objectively
+              and track fair, merit-based decision making.
+            </p>
+          </article>
+
+          <!-- Feature 6 -->
+          <article class="feature-card reveal">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none">
+                <path
+                  d="M17 21V19A4 4 0 0013 15H5A4 4 0 001 19V21M9 11A4 4 0 109 3A4 4 0 009 11ZM23 21V19A4 4 0 0020 15.13M16 3.13A4 4 0 0116 10.87"
+                  stroke="currentColor"
+                  stroke-width="1.9"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </div>
+            <h3>Direct Skill Matching</h3>
+            <p>
+              Matches candidates directly to roles that value their demonstrated strengths,
+              cutting out keyword stuffing and cold applications.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================== CALL TO ACTION BANNER ======================== -->
+    <section class="cta-section">
+      <div class="container">
+        <div class="cta-banner reveal">
+          <div class="cta-content">
+            <h2>Ready to Put Proof Ahead of Pedigree?</h2>
+            <p>
+              Explore the platform as a candidate showcasing real work or a recruiter
+              hiring for verified skills.
+            </p>
+          </div>
+          <div class="cta-actions">
+            <button
+              type="button"
+              class="btn btn-white btn-lg"
+              data-open-login="candidate"
+            >
+              Join as Candidate
+            </button>
+            <button
+              type="button"
+              class="btn btn-outline-white btn-lg"
+              data-open-login="recruiter"
+            >
+              Hire by Skills
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ======================== FOOTER ======================== -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand-col">
+        <a href="#home" class="brand footer-brand">
+          <span class="brand-icon" aria-hidden="true">
+            <svg viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path
+                d="M14 2.5L4.5 6.5V13.2C4.5 19.2 8.55 24.75 14 26C19.45 24.75 23.5 19.2 23.5 13.2V6.5L14 2.5Z"
+                fill="currentColor"
+                fill-opacity="0.14"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linejoin="round"
+              />
+              <path
+                d="M9.8 14.3L12.7 17.2L18.5 11.4"
+                stroke="currentColor"
+                stroke-width="2.2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </span>
+          <span class="brand-text">Proof Over Pedigree</span>
+        </a>
+        <p class="footer-desc">
+          Building a fairer hiring future where verified skills and real projects open
+          doors — regardless of college name.
+        </p>
+      </div>
+
+      <div class="footer-links-col">
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#how-it-works">How It Works</a></li>
+          <li><a href="#features">Features</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-links-col">
+        <h4>Account</h4>
+        <ul>
+          <li>
+            <button type="button" class="footer-link-btn" data-open-login="candidate">
+              Candidate Login
+            </button>
+          </li>
+          <li>
+            <button type="button" class="footer-link-btn" data-open-login="recruiter">
+              Recruiter Login
+            </button>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; 2026 Proof Over Pedigree. Hackathon Frontend Prototype.</p>
+    </div>
+  </footer>
+
+  <!-- ======================== LOGIN / REGISTER MODAL ======================== -->
+  <div
+    class="modal-backdrop"
+    id="login-modal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="modal-title"
+    hidden
+  >
+    <div class="modal-card">
+      <button
+        type="button"
+        class="modal-close"
+        id="modal-close"
+        aria-label="Close account modal"
+      >
+        <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+          <path
+            d="M15 5L5 15M5 5L15 15"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+          />
+        </svg>
+      </button>
+
+      <h2 class="modal-title" id="modal-title">Welcome Back</h2>
+      <p class="modal-subtitle" id="modal-subtitle">
+        Sign in to showcase verified skills and explore opportunities.
+      </p>
+
+      <!-- Candidate / Recruiter Role Tabs -->
+      <div class="role-tabs" role="tablist" aria-label="Choose account type">
+        <button
+          type="button"
+          class="role-tab active"
+          role="tab"
+          aria-selected="true"
+          data-role="candidate"
+        >
+          Candidate
+        </button>
+        <button
+          type="button"
+          class="role-tab"
+          role="tab"
+          aria-selected="false"
+          data-role="recruiter"
+        >
+          Recruiter
+        </button>
+      </div>
+
+      <!-- Login / Registration Form -->
+      <form id="login-form" class="login-form" novalidate>
+        <div class="form-group" id="fullname-group" hidden>
+          <label for="login-fullname">Full Name</label>
+          <input
+            type="text"
+            id="login-fullname"
+            name="fullName"
+            placeholder="Enter your full name"
+            autocomplete="name"
+          />
+        </div>
+
+        <div class="form-group">
+          <label for="login-email">Email Address</label>
+          <input
+            type="email"
+            id="login-email"
+            name="email"
+            placeholder="you@example.com"
+            autocomplete="email"
+            required
+          />
+        </div>
+
+        <div class="form-group">
+          <label for="login-password">Password</label>
+          <input
+            type="password"
+            id="login-password"
+            name="password"
+            placeholder="Enter your password"
+            autocomplete="current-password"
+            minlength="6"
+            required
+          />
+        </div>
+
+        <div class="form-group" id="skills-group" hidden>
+          <label for="login-skills">Skills</label>
+          <input
+            type="text"
+            id="login-skills"
+            name="skills"
+            placeholder="e.g. Java, HTML, CSS"
+          />
+        </div>
+
+        <p class="form-feedback" id="form-feedback" aria-live="polite"></p>
+
+        <button type="submit" class="btn btn-primary btn-block" id="login-submit-btn">
+          Login as Candidate
+        </button>
+      </form>
+
+      <p class="account-switch-text" id="account-switch-text">
+        Don't have an account?
+        <button type="button" id="toggle-register" class="footer-link-btn">
+          Register
+        </button>
+      </p>
+
+      <p class="demo-notice" id="demo-notice">
+        Login authentication will be connected in a later phase.
+      </p>
+    </div>
+  </div>
+
+  <!-- External JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>

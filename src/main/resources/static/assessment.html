@@ -1,0 +1,585 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="Software Developer practical coding assessment demo for Proof Over Pedigree. Solve a language-independent problem in Java, Python, C, C++, or JavaScript."
+  />
+  <title>Software Developer Assessment — Proof Over Pedigree</title>
+
+  <!-- Google Font: Inter (with clean system fallbacks in CSS) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Shared Stylesheet -->
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Skip link for keyboard accessibility -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- ======================== NAVBAR ======================== -->
+  <header class="site-header" id="site-header">
+    <div class="container nav-container">
+      <!-- Brand Logo -->
+      <a href="index.html#home" class="brand" aria-label="Proof Over Pedigree Home">
+        <span class="brand-icon" aria-hidden="true">
+          <svg viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path
+              d="M14 2.5L4.5 6.5V13.2C4.5 19.2 8.55 24.75 14 26C19.45 24.75 23.5 19.2 23.5 13.2V6.5L14 2.5Z"
+              fill="currentColor"
+              fill-opacity="0.14"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linejoin="round"
+            />
+            <path
+              d="M9.8 14.3L12.7 17.2L18.5 11.4"
+              stroke="currentColor"
+              stroke-width="2.2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            />
+          </svg>
+        </span>
+        <span class="brand-text">Proof Over Pedigree</span>
+      </a>
+
+      <!-- Mobile Menu Toggle -->
+      <button
+        type="button"
+        class="nav-toggle"
+        id="nav-toggle"
+        aria-expanded="false"
+        aria-controls="primary-nav"
+        aria-label="Toggle navigation menu"
+      >
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+
+      <!-- Navigation Links -->
+      <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
+        <ul class="nav-list">
+          <li><a href="index.html#home" class="nav-link">Home</a></li>
+          <li><a href="index.html#about" class="nav-link">About</a></li>
+          <li><a href="index.html#how-it-works" class="nav-link">How It Works</a></li>
+          <li><a href="index.html#features" class="nav-link">Features</a></li>
+          <li>
+            <a href="assessment.html" class="nav-link active" aria-current="page">
+              Assessment
+            </a>
+          </li>
+          <li>
+            <button
+              type="button"
+              class="btn btn-primary btn-sm nav-login-btn"
+              data-open-login="candidate"
+            >
+              Login
+            </button>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- ======================== ASSESSMENT HEADER ======================== -->
+    <section class="assessment-hero">
+      <div class="container">
+        <a href="index.html#home" class="back-link">
+          <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+            <path
+              d="M15.833 10H4.167M4.167 10L9.167 15M4.167 10L9.167 5"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            />
+          </svg>
+          Back to Home
+        </a>
+
+        <div class="assessment-intro">
+          <div class="assessment-tags">
+            <span class="section-tag">Job Role: Software Developer</span>
+            <span class="proto-tag">Frontend Demo Only</span>
+          </div>
+
+          <h1 class="assessment-title">Practical Skill Assessment</h1>
+          <p class="assessment-subtitle">
+            Choose your preferred programming language and solve the problem below.
+            This page is a frontend prototype — your code is not executed, evaluated,
+            verified, or saved on any server.
+          </p>
+        </div>
+
+        <!-- Hidden Candidate Details Strip (UI Demonstration Only) -->
+        <div class="blind-strip" aria-label="Candidate fields omitted in this demo UI">
+          <div class="blind-strip-header">
+            <svg viewBox="0 0 18 18" fill="none" aria-hidden="true">
+              <path
+                d="M2.25 2.25L15.75 15.75M7.41 7.41A2.25 2.25 0 0010.59 10.59M4.58 4.62C3.09 5.66 2 7.2 1.5 9c1.27 3.06 4.19 5.25 7.5 5.25 1.32 0 2.57-.33 3.67-.92M9.53 3.77C12.66 4.02 15.27 6.13 16.5 9c-.46 1.11-1.12 2.11-1.95 2.94"
+                stroke="currentColor"
+                stroke-width="1.6"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+            <span>Personal details omitted from this form (demo layout only — backend privacy is not implemented yet)</span>
+          </div>
+          <div class="blind-fields">
+            <div class="blind-field">
+              <span class="blind-field-label">Candidate Name</span>
+              <span class="redacted-badge">Hidden</span>
+            </div>
+            <div class="blind-field">
+              <span class="blind-field-label">College Name</span>
+              <span class="redacted-badge">Hidden</span>
+            </div>
+            <div class="blind-field">
+              <span class="blind-field-label">Academic Marks</span>
+              <span class="redacted-badge">Hidden</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================== ASSESSMENT WORKSPACE ======================== -->
+    <section class="section assessment-workspace">
+      <div class="container assessment-grid">
+        <!-- Left Column: Task Brief & Reference Criteria -->
+        <div class="assessment-brief">
+          <!-- Problem Statement Card -->
+          <article class="panel-card">
+            <div class="panel-header">
+              <span class="panel-badge">Problem Statement</span>
+              <h2>Find the Largest Number</h2>
+            </div>
+            <p class="panel-desc problem-highlight">
+              Given an array of integers, find the largest number.
+            </p>
+
+            <h3 class="panel-subheading">Instructions</h3>
+            <ol class="instruction-list">
+              <li>
+                Write a function or program in your chosen language that accepts an
+                array (or list) of integers.
+              </li>
+              <li>
+                Return or print the largest integer found in the array.
+              </li>
+              <li>
+                Handle edge cases such as negative numbers, duplicate maximum values,
+                and single-element arrays.
+              </li>
+              <li>
+                Try to solve it in a single pass through the array rather than sorting
+                the entire list first.
+              </li>
+            </ol>
+
+            <h3 class="panel-subheading">Examples</h3>
+            <div class="example-box">
+              <div class="example-row">
+                <span class="example-label">Input:</span>
+                <code>[3, 7, 2, 9, 4]</code>
+                <span class="example-arrow" aria-hidden="true">&rarr;</span>
+                <span class="example-label">Output:</span>
+                <code>9</code>
+              </div>
+              <div class="example-row">
+                <span class="example-label">Input:</span>
+                <code>[-10, -3, -25, -7]</code>
+                <span class="example-arrow" aria-hidden="true">&rarr;</span>
+                <span class="example-label">Output:</span>
+                <code>-3</code>
+              </div>
+              <div class="example-row">
+                <span class="example-label">Input:</span>
+                <code>[5]</code>
+                <span class="example-arrow" aria-hidden="true">&rarr;</span>
+                <span class="example-label">Output:</span>
+                <code>5</code>
+              </div>
+            </div>
+
+            <div class="panel-tip">
+              <strong>Edge Case Note:</strong> Mention or guard how your solution
+              handles an empty array (for example, returning an error or message).
+            </div>
+          </article>
+
+          <!-- Evaluation Criteria Card -->
+          <article class="panel-card">
+            <div class="panel-header">
+              <span class="panel-badge panel-badge-neutral">Reference Rubric</span>
+              <h2>Evaluation Criteria</h2>
+            </div>
+            <p class="panel-desc">
+              These criteria describe what reviewers would look for in a future backend
+              review phase. <strong>Nothing is executed or graded in this prototype.</strong>
+            </p>
+
+            <ul class="criteria-list">
+              <li class="criteria-item">
+                <div class="criteria-dot" aria-hidden="true"></div>
+                <div>
+                  <h4>Correctness</h4>
+                  <p>Logic accurately identifies the largest integer in standard inputs.</p>
+                </div>
+              </li>
+              <li class="criteria-item">
+                <div class="criteria-dot" aria-hidden="true"></div>
+                <div>
+                  <h4>Edge-Case Handling</h4>
+                  <p>Handles negative numbers, duplicates, single-element, and empty arrays.</p>
+                </div>
+              </li>
+              <li class="criteria-item">
+                <div class="criteria-dot" aria-hidden="true"></div>
+                <div>
+                  <h4>Readability &amp; Structure</h4>
+                  <p>Uses clear variable names, tidy indentation, and straightforward control flow.</p>
+                </div>
+              </li>
+              <li class="criteria-item">
+                <div class="criteria-dot" aria-hidden="true"></div>
+                <div>
+                  <h4>Efficiency Awareness</h4>
+                  <p>Prefers a simple single-pass scan (<code>O(n)</code>) over unnecessary sorting.</p>
+                </div>
+              </li>
+            </ul>
+          </article>
+        </div>
+
+        <!-- Right Column: Code Submission Form & Demo Confirmation -->
+        <div class="assessment-submit-col">
+          <!-- Submission Form Card -->
+          <div class="panel-card submission-card" id="submission-card">
+            <div class="panel-header">
+              <span class="panel-badge">Submission</span>
+              <h2>Paste Your Solution</h2>
+            </div>
+
+            <div class="demo-banner" role="note">
+              <strong>Prototype Notice:</strong> Submitting runs a basic input check in
+              your browser only. Your code is <strong>not executed, evaluated, verified,
+              or stored</strong>.
+            </div>
+
+            <form id="assessment-form" class="assessment-form" novalidate>
+              <!-- Programming Language Dropdown -->
+              <div class="form-group">
+                <label for="language-select">Programming Language</label>
+                <select
+                  id="language-select"
+                  name="language"
+                  class="language-select"
+                  required
+                >
+                  <option value="" selected>Select a Language</option>
+                  <option value="Java">Java</option>
+                  <option value="Python">Python</option>
+                  <option value="C">C</option>
+                  <option value="C++">C++</option>
+                  <option value="JavaScript">JavaScript</option>
+                </select>
+              </div>
+
+              <!-- Code Editor Area -->
+              <div class="form-group">
+                <label for="solution-code">Your Solution</label>
+
+                <!-- Editor Shell: Selected Language Bar + Code Area -->
+                <div class="editor-shell">
+                  <div class="editor-toolbar">
+                    <span
+                      class="selected-language-pill"
+                      id="selected-language-pill"
+                      aria-live="polite"
+                    >
+                      Selected Language: <strong id="selected-language-value">None</strong>
+                    </span>
+                    <span class="char-counter" id="char-counter" aria-live="polite">
+                      0 characters
+                    </span>
+                  </div>
+
+                  <textarea
+                    id="solution-code"
+                    name="solutionCode"
+                    class="code-editor"
+                    rows="15"
+                    spellcheck="false"
+                    autocapitalize="off"
+                    autocomplete="off"
+                    placeholder="Select a programming language above, then write or paste your solution here..."
+                    required
+                  ></textarea>
+                </div>
+                <p class="editor-help">
+                  Basic browser check requires selecting a language and entering at least
+                  25 characters.
+                </p>
+              </div>
+
+              <p class="form-feedback" id="assessment-feedback" aria-live="polite"></p>
+
+              <div class="assessment-actions">
+                <button type="submit" class="btn btn-primary btn-lg" id="submit-solution-btn">
+                  Submit Demo Solution
+                </button>
+                <button type="button" class="btn btn-outline btn-lg" id="clear-code-btn">
+                  Clear Code
+                </button>
+              </div>
+            </form>
+          </div>
+
+          <!-- Demo Submission Confirmation Card (Hidden Until Valid Submit) -->
+          <div
+            class="panel-card confirmation-card"
+            id="confirmation-card"
+            role="status"
+            aria-live="polite"
+            hidden
+          >
+            <div class="confirmation-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none">
+                <circle cx="12" cy="12" r="9.5" stroke="currentColor" stroke-width="1.9" />
+                <path
+                  d="M8.5 12.2L10.8 14.5L15.6 9.7"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </div>
+
+            <span class="proto-tag">Demo Only — Not Executed, Evaluated, or Stored</span>
+            <h2 class="confirmation-title">Demo Submission Confirmed</h2>
+            <p class="confirmation-text">
+              Your entry passed the basic browser input check. Because this is a
+              frontend prototype, your code was <strong>not executed, evaluated, graded,
+              verified, or sent to a server</strong>. Refreshing the page clears this preview.
+            </p>
+
+            <dl class="summary-list">
+              <div class="summary-row">
+                <dt>Job Role</dt>
+                <dd>Software Developer</dd>
+              </div>
+              <div class="summary-row">
+                <dt>Problem</dt>
+                <dd>Find the Largest Number</dd>
+              </div>
+              <div class="summary-row">
+                <dt>Selected Language</dt>
+                <dd id="submitted-language">—</dd>
+              </div>
+              <div class="summary-row">
+                <dt>Candidate Name</dt>
+                <dd><span class="redacted-badge">Hidden in Demo UI</span></dd>
+              </div>
+              <div class="summary-row">
+                <dt>College Name</dt>
+                <dd><span class="redacted-badge">Hidden in Demo UI</span></dd>
+              </div>
+              <div class="summary-row">
+                <dt>Academic Marks</dt>
+                <dd><span class="redacted-badge">Hidden in Demo UI</span></dd>
+              </div>
+              <div class="summary-row">
+                <dt>Submission Length</dt>
+                <dd id="submitted-length">0 characters</dd>
+              </div>
+            </dl>
+
+            <div class="confirmation-actions">
+              <button type="button" class="btn btn-primary" id="edit-draft-btn">
+                Back to Code Editor
+              </button>
+              <a href="index.html#home" class="btn btn-outline">
+                Return to Home
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ======================== FOOTER ======================== -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand-col">
+        <a href="index.html#home" class="brand footer-brand">
+          <span class="brand-icon" aria-hidden="true">
+            <svg viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path
+                d="M14 2.5L4.5 6.5V13.2C4.5 19.2 8.55 24.75 14 26C19.45 24.75 23.5 19.2 23.5 13.2V6.5L14 2.5Z"
+                fill="currentColor"
+                fill-opacity="0.14"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linejoin="round"
+              />
+              <path
+                d="M9.8 14.3L12.7 17.2L18.5 11.4"
+                stroke="currentColor"
+                stroke-width="2.2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </span>
+          <span class="brand-text">Proof Over Pedigree</span>
+        </a>
+        <p class="footer-desc">
+          Building a fairer hiring future where verified skills and real projects open
+          doors — regardless of college name.
+        </p>
+      </div>
+
+      <div class="footer-links-col">
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="index.html#home">Home</a></li>
+          <li><a href="index.html#about">About</a></li>
+          <li><a href="index.html#how-it-works">How It Works</a></li>
+          <li><a href="index.html#features">Features</a></li>
+          <li><a href="assessment.html">Assessment</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-links-col">
+        <h4>Account</h4>
+        <ul>
+          <li>
+            <button type="button" class="footer-link-btn" data-open-login="candidate">
+              Candidate Login
+            </button>
+          </li>
+          <li>
+            <button type="button" class="footer-link-btn" data-open-login="recruiter">
+              Recruiter Login
+            </button>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; 2026 Proof Over Pedigree. Hackathon Frontend Prototype.</p>
+    </div>
+  </footer>
+
+  <!-- ======================== LOGIN MODAL (FRONTEND ONLY) ======================== -->
+  <div
+    class="modal-backdrop"
+    id="login-modal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="modal-title"
+    hidden
+  >
+    <div class="modal-card">
+      <button
+        type="button"
+        class="modal-close"
+        id="modal-close"
+        aria-label="Close login modal"
+      >
+        <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+          <path
+            d="M15 5L5 15M5 5L15 15"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+          />
+        </svg>
+      </button>
+
+      <h2 class="modal-title" id="modal-title">Welcome Back</h2>
+      <p class="modal-subtitle" id="modal-subtitle">
+        Sign in to showcase verified skills and explore opportunities.
+      </p>
+
+      <!-- Candidate / Recruiter Role Tabs -->
+      <div class="role-tabs" role="tablist" aria-label="Choose account type">
+        <button
+          type="button"
+          class="role-tab active"
+          role="tab"
+          aria-selected="true"
+          data-role="candidate"
+        >
+          Candidate
+        </button>
+        <button
+          type="button"
+          class="role-tab"
+          role="tab"
+          aria-selected="false"
+          data-role="recruiter"
+        >
+          Recruiter
+        </button>
+      </div>
+
+      <!-- Demo Login Form (No Backend) -->
+      <form id="login-form" class="login-form" novalidate>
+        <div class="form-group">
+          <label for="login-email">Email Address</label>
+          <input
+            type="email"
+            id="login-email"
+            name="email"
+            placeholder="you@example.com"
+            autocomplete="email"
+            required
+          />
+        </div>
+
+        <div class="form-group">
+          <label for="login-password">Password</label>
+          <input
+            type="password"
+            id="login-password"
+            name="password"
+            placeholder="Enter your password"
+            autocomplete="current-password"
+            minlength="6"
+            required
+          />
+        </div>
+
+        <p class="form-feedback" id="form-feedback" aria-live="polite"></p>
+
+        <button type="submit" class="btn btn-primary btn-block" id="login-submit-btn">
+          Login as Candidate
+        </button>
+      </form>
+
+      <p class="demo-notice">
+        Demo UI only — backend authentication will be connected in the next phase.
+      </p>
+    </div>
+  </div>
+
+  <!-- Shared JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>

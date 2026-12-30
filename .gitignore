@@ -1,0 +1,20 @@
+# Ignore database credentials
+src/main/resources/application.properties
+
+# Maven build files
+target/
+
+# Eclipse files
+.metadata/
+.settings/
+.classpath
+.project
+
+# Logs
+*.log
+
+# Environment secrets
+.env
+application-local.properties
+application.properties
+*.class
