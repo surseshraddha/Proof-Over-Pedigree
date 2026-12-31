@@ -396,8 +396,8 @@ document.addEventListener("DOMContentLoaded", () => {
 		if (currentMode === "login") {
 
 		    apiUrl = currentRole === "candidate"
-		        ? "http://localhost:8082/api/auth/candidate/login"
-		        : "http://localhost:8082/api/auth/recruiter/login";
+		        ? "https://proof-over-pedigree.onrender.com/api/auth/candidate/login"
+		        : "https://proof-over-pedigree.onrender.com/api/auth/recruiter/login";
 
 		    requestData = {
 		        email: email,
@@ -423,7 +423,7 @@ document.addEventListener("DOMContentLoaded", () => {
 		            return;
 		        }
 
-		        apiUrl = "http://localhost:8082/api/candidate/register";
+		       apiUrl = "https://proof-over-pedigree.onrender.com/api/candidate/register";
 
 		        requestData = {
 		            fullName: fullName,
@@ -442,8 +442,7 @@ document.addEventListener("DOMContentLoaded", () => {
 		            return;
 		        }
 
-		        apiUrl = "http://localhost:8082/api/recruiter/register";
-
+		        apiUrl = "https://proof-over-pedigree.onrender.com/api/recruiter/register";
 		        requestData = {
 		            fullName: fullName,
 		            email: email,
