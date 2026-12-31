@@ -366,10 +366,10 @@ document.addEventListener("DOMContentLoaded", () => {
 
     });
 
+	
 	/* ---------- Registration and Login API Connection ---------- */
 
 	loginForm.addEventListener("submit", async (event) => {
-
 	    event.preventDefault();
 	    clearFeedback();
 
@@ -388,69 +388,68 @@ document.addEventListener("DOMContentLoaded", () => {
 	        return;
 	    }
 
-	    
-		
-		let apiUrl;
-		let requestData;
+	    let apiUrl;
+	    let requestData;
 
-		if (currentMode === "login") {
+	    if (currentMode === "login") {
 
-		    apiUrl = currentRole === "candidate"
-		        ? "https://proof-over-pedigree.onrender.com/api/auth/candidate/login"
-		        : "https://proof-over-pedigree.onrender.com/api/auth/recruiter/login";
+	        apiUrl = currentRole === "candidate"
+	            ? "https://proof-over-pedigree.onrender.com/api/auth/candidate/login"
+	            : "https://proof-over-pedigree.onrender.com/api/auth/recruiter/login";
 
-		    requestData = {
-		        email: email,
-		        password: password
-		    };
+	        requestData = {
+	            email: email,
+	            password: password
+	        };
 
-		} else {
+	    } else {
 
-		    if (currentRole === "candidate") {
+	        if (currentRole === "candidate") {
 
-		        const fullName = fullNameInput.value.trim();
-		        const skills = skillsInput.value.trim();
+	            const fullName = fullNameInput.value.trim();
+	            const skills = skillsInput.value.trim();
 
-		        if (!fullName) {
-		            showFeedback("Please enter your full name.", "error");
-		            fullNameInput.focus();
-		            return;
-		        }
+	            if (!fullName) {
+	                showFeedback("Please enter your full name.", "error");
+	                fullNameInput.focus();
+	                return;
+	            }
 
-		        if (!skills) {
-		            showFeedback("Please enter your skills.", "error");
-		            skillsInput.focus();
-		            return;
-		        }
+	            if (!skills) {
+	                showFeedback("Please enter your skills.", "error");
+	                skillsInput.focus();
+	                return;
+	            }
 
-		       apiUrl = "https://proof-over-pedigree.onrender.com/api/candidate/register";
+	            apiUrl = "https://proof-over-pedigree.onrender.com/api/candidate/register";
 
-		        requestData = {
-		            fullName: fullName,
-		            email: email,
-		            password: password,
-		            skills: skills
-		        };
+	            requestData = {
+	                fullName: fullName,
+	                email: email,
+	                password: password,
+	                skills: skills
+	            };
 
-		    } else {
+	        } else {
 
-		        const fullName = fullNameInput.value.trim();
+	            const fullName = fullNameInput.value.trim();
 
-		        if (!fullName) {
-		            showFeedback("Please enter your full name.", "error");
-		            fullNameInput.focus();
-		            return;
-		        }
+	            if (!fullName) {
+	                showFeedback("Please enter your full name.", "error");
+	                fullNameInput.focus();
+	                return;
+	            }
 
-		        apiUrl = "https://proof-over-pedigree.onrender.com/api/recruiter/register";
-		        requestData = {
-		            fullName: fullName,
-		            email: email,
-		            password: password
-		        };
-		    }
-		}
-		
+	            apiUrl = "https://proof-over-pedigree.onrender.com/api/recruiter/register";
+
+	            requestData = {
+	                fullName: fullName,
+	                email: email,
+	                password: password
+	            };
+	        }
+	    }
+
 	    loginSubmitBtn.disabled = true;
 	    loginSubmitBtn.textContent =
 	        currentMode === "login" ? "Logging in..." : "Registering...";
@@ -468,6 +467,7 @@ document.addEventListener("DOMContentLoaded", () => {
 	        const responseText = await response.text();
 
 	        let responseData = {};
+
 	        try {
 	            responseData = responseText ? JSON.parse(responseText) : {};
 	        } catch {
@@ -476,7 +476,9 @@ document.addEventListener("DOMContentLoaded", () => {
 
 	        if (!response.ok) {
 	            throw new Error(
-	                responseData.message || responseText || `Request failed (${response.status})`
+	                responseData.message ||
+	                responseText ||
+	                `Request failed (${response.status})`
 	            );
 	        }
 
@@ -485,16 +487,14 @@ document.addEventListener("DOMContentLoaded", () => {
 	            sessionStorage.setItem("userId", responseData.userId);
 	            sessionStorage.setItem("userEmail", responseData.email);
 	            sessionStorage.setItem("userRole", responseData.role);
-				if (responseData.role === "CANDIDATE") {
-				    window.location.href = "candidate-dashboard.html";
-				}
-				else if (responseData.role === "RECRUITER") {
-				    window.location.href = "recruiter-dashboard.html";
-				}
 
-	            showFeedback("Login successful! Welcome.", "success");
-				console.log("USER ROLE:", responseData.role);
-	            console.log("Login Response:", responseData);
+	            if (responseData.role === "CANDIDATE") {
+	                window.location.href = "candidate-dashboard.html";
+	            } else if (responseData.role === "RECRUITER") {
+	                window.location.href = "recruiter-dashboard.html";
+	            } else {
+	                showFeedback("Login successful, but user role is invalid.", "error");
+	            }
 
 	        } else {
 
@@ -530,9 +530,8 @@ document.addEventListener("DOMContentLoaded", () => {
 	                ? roleCopy[currentRole].buttonText
 	                : `Login as ${currentRole === "candidate" ? "Candidate" : "Recruiter"}`;
 	    }
-
 	});
-
+	
     // Initial Modal State
 
     updateFormMode();
