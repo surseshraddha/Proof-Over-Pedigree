@@ -1,5 +1,4 @@
 # Ignore database credentials
-src/main/resources/application.properties
 
 # Maven build files
 target/
@@ -18,3 +17,5 @@ target/
 application-local.properties
 application.properties
 *.class
+
+application.properties

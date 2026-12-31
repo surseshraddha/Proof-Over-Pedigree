@@ -6,7 +6,8 @@ COPY src ./src
 
 RUN mvn clean package -DskipTests
 
-FROM openjdk:8-jre
+
+FROM eclipse-temurin:8-jre
 WORKDIR /app
 
 COPY --from=build /app/target/*.jar app.jar
